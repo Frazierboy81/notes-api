@@ -14,3 +14,6 @@
 ## Dev Dependencies
 
 - Nodemon
+
+## Generate random string
+openssl rand -hex32
